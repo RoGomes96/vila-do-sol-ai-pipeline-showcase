@@ -1,0 +1,37 @@
+{
+  "slug": "ep-999-exemplo-praca-ensolarada",
+  "episodeNumber": 999,
+  "format": "episode",
+  "title": "Brincando com o Vento na Praça | Vila do Sol",
+  "titleAlternatives": [
+    "A Brincadeira do Cata-Vento | História Infantil (2 a 4 anos)",
+    "Descobrindo o Vento Devagarinho | Vila do Sol"
+  ],
+  "description": "Na Vila do Sol, os amigos descobrem como observar a brisa e brincar no próprio ritmo torna a tarde na praça ainda mais divertida. Uma história calma e narrada especialmente para crianças de 2 a 4 anos.\n\nPergunta para conversar depois do vídeo: \"Para onde o vento soprou hoje?\"",
+  "tags": [
+    "desenho infantil educativo",
+    "história infantil narrada",
+    "desenho calmo primeira infância",
+    "animação infantil português",
+    "Vila do Sol",
+    "desenho sem hiperestimulação"
+  ],
+  "youtubeSettings": {
+    "categoryId": "27",
+    "defaultLanguage": "pt-BR",
+    "madeForKids": true,
+    "privacyStatus": "unlisted"
+  },
+  "artifacts": {
+    "videoPath": "out/ep-999-exemplo-praca-ensolarada/ep-999-horizontal.mp4",
+    "thumbnailPath": "out/ep-999-exemplo-praca-ensolarada/ep-999-thumbnail.png"
+  },
+  "validation": {
+    "titleWithinLimit": true,
+    "tagsTotalChars": 154,
+    "tagsWithin500CharLimit": true,
+    "coppaSafe": true,
+    "descriptionAutoReviewStatus": "aprovada_automaticamente",
+    "dryRunReady": true
+  }
+}

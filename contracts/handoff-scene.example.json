@@ -1,0 +1,65 @@
+{
+  "episodio": 999,
+  "titulo": "A Aventura na Praça Ensolarada (Exemplo Sanitizado)",
+  "duracao_estimada_s": 42,
+  "estilo": "2D vetor limpo, paleta infantil acolhedora",
+  "cenas": [
+    {
+      "id": 1,
+      "bloco": 1,
+      "inicio_s": 0,
+      "duracao_s": 20,
+      "local": "praca_ensolarada",
+      "personagens": ["PersonagemA", "PersonagemB"],
+      "acao": "PersonagemA observa o cata-vento colorido girar devagar na praça e acena para PersonagemB, que se aproxima sorrindo pelo caminho de pedras.",
+      "expressao": {
+        "PersonagemA": "surpreso",
+        "PersonagemB": "feliz"
+      },
+      "falas": [
+        {
+          "quem": "PERSONAGEM_A",
+          "texto": "Olha só como o vento faz o cata-vento girar!",
+          "emocao": "feliz",
+          "sfx_antes": "brisa-suave.wav"
+        },
+        {
+          "quem": "NARRADOR",
+          "texto": "Você consegue soprar bem devagarinho como o vento? [pausa 2s] Isso mesmo!"
+        }
+      ],
+      "camera": "close zoom_in_lento",
+      "trilha": "Xilofone alegre e suave em volume baixo (sem copyright)",
+      "sfx": ["brisa-suave.wav"],
+      "gag": {
+        "tipo": "reacao_badge",
+        "gatilho": "cata-vento girar",
+        "personagem": "PersonagemA",
+        "badge": "star"
+      }
+    },
+    {
+      "id": 2,
+      "bloco": 2,
+      "inicio_s": 20,
+      "duracao_s": 22,
+      "local": "praca_ensolarada",
+      "personagens": ["PersonagemA", "PersonagemB"],
+      "acao": "Os dois amigos sentam no banco da praça e observam uma folha cair devagarinho enquanto combinam a próxima brincadeira.",
+      "expressao": {
+        "PersonagemA": "calmo",
+        "PersonagemB": "orgulhoso"
+      },
+      "falas": [
+        {
+          "quem": "PERSONAGEM_B",
+          "texto": "Brincar com calma deixa tudo mais gostoso de observar!",
+          "sfx_apos": "sininho-suave.wav"
+        }
+      ],
+      "camera": "plano_medio fixa",
+      "trilha": "Piano suave e acolhedor de transição",
+      "sfx": ["sininho-suave.wav"]
+    }
+  ]
+}
