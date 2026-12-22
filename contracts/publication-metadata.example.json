@@ -1,37 +1,39 @@
 {
+  "schemaVersion": 1,
   "slug": "ep-999-exemplo-praca-ensolarada",
   "episodeNumber": 999,
   "format": "episode",
+  "statusRevisao": "pronto_para_aprovacao",
   "title": "Brincando com o Vento na Praça | Vila do Sol",
   "titleAlternatives": [
-    "A Brincadeira do Cata-Vento | História Infantil (2 a 4 anos)",
-    "Descobrindo o Vento Devagarinho | Vila do Sol"
+    "A Brincadeira do Cata-Vento | História Calma | Vila do Sol",
+    "Descobrindo o Vento na Praça | Vila do Sol"
   ],
-  "description": "Na Vila do Sol, os amigos descobrem como observar a brisa e brincar no próprio ritmo torna a tarde na praça ainda mais divertida. Uma história calma e narrada especialmente para crianças de 2 a 4 anos.\n\nPergunta para conversar depois do vídeo: \"Para onde o vento soprou hoje?\"",
-  "tags": [
-    "desenho infantil educativo",
-    "história infantil narrada",
-    "desenho calmo primeira infância",
-    "animação infantil português",
-    "Vila do Sol",
-    "desenho sem hiperestimulação"
-  ],
+  "description": "História calma e 100% narrada na Vila do Sol: os amigos descobrem como observar a brisa e brincar no próprio ritmo torna a tarde na praça ainda mais divertida.\n\nSobre este episódio:\n• Público: primeira infância\n• Formato: história 100% narrada em português brasileiro, ritmo calmo e sem hiperestimulação\n• Duração: 3:10\n\nPara conversar depois do vídeo: \"Para onde o vento soprou hoje?\"",
+  "tags": [],
+  "playlistSugerida": "Histórias Calmas da Vila do Sol",
   "youtubeSettings": {
-    "categoryId": "27",
+    "privacyStatus": "unlisted",
+    "selfDeclaredMadeForKids": true,
     "defaultLanguage": "pt-BR",
-    "madeForKids": true,
-    "privacyStatus": "unlisted"
+    "defaultAudioLanguage": "pt-BR",
+    "categoryId": "27",
+    "notifySubscribers": false,
+    "embeddable": true,
+    "publicStatsViewable": true,
+    "uploadThumbnail": true
   },
   "artifacts": {
     "videoPath": "out/ep-999-exemplo-praca-ensolarada/ep-999-horizontal.mp4",
     "thumbnailPath": "out/ep-999-exemplo-praca-ensolarada/ep-999-thumbnail.png"
   },
-  "validation": {
-    "titleWithinLimit": true,
-    "tagsTotalChars": 154,
-    "tagsWithin500CharLimit": true,
-    "coppaSafe": true,
-    "descriptionAutoReviewStatus": "aprovada_automaticamente",
-    "dryRunReady": true
+  "source": {
+    "manifestMode": "hybrid-tts",
+    "durationSec": 190.4,
+    "durationFormatted": "3:10"
+  },
+  "descricaoRevisao": {
+    "rodada": 1,
+    "status": "aprovada_automaticamente"
   }
 }
